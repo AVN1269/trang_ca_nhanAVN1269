@@ -1,0 +1,183 @@
+/* Reset & nền */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+}
+
+/* Header */
+#header {
+    background-color: #008cff;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+#header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+#header p {
+    margin: 5px 0 0;
+}
+
+/* Menu chính */
+#menu {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+#menu ul li {
+    position: relative;
+}
+
+#menu ul li a {
+    display: block;
+    padding: 15px 20px;
+    transition: background-color 0.3s;
+}
+
+#menu ul li:hover {
+    background-color: #009dff;
+}
+
+/* Menu cấp 2 */
+#menu ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #00aaff;
+    min-width: 200px;
+    flex-direction: column;
+    z-index: 100;
+}
+
+#menu ul li:hover > ul {
+    display: flex;
+}
+
+/* Menu cấp 3 mở sang phải */
+#menu ul li ul li {
+    position: relative;
+}
+
+#menu ul li ul li ul {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: #00bfff;
+    min-width: 200px;
+    flex-direction: column;
+    z-index: 101;
+}
+
+#menu ul li ul li:hover > ul {
+    display: flex;
+}
+
+/* Nội dung chính */
+#main {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+/* Nội dung chính chiếm nhiều diện tích */
+#content {
+    flex: 3;
+}
+
+/* Sidebar nhỏ gọn bên cạnh */
+#sidebar {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Tiêu đề màu xanh, chữ trắng */
+.header-box {
+    background-color: #008cff;
+    padding: 10px 15px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+.header-box .title {
+    color: white;
+    margin: 0;
+}
+
+/* Nội dung nền trắng, chữ đen */
+.content-body {
+    background-color: white;
+    color: black;
+    padding: 15px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+
+/* Nút bấm */
+.btn {
+    padding: 10px 15px;
+    background-color: #0088ff;
+    color: #ffffff;
+    border-radius: 4px;
+    margin-top: 10px;
+    display: inline-block;
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0066cc;
+}
+
+/* Footer */
+#footer {
+    background-color: #008cff;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+/* Khung tiêu đề màu xanh, chữ trắng */
+.header-box {
+    background-color: #008cff;
+    padding: 10px 15px;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+.header-box .title {
+    color: white;
+    margin: 0;
+}
+/* Nội dung nền trắng, chữ đen */
+.content-body {
+    background-color: white;
+    color: black;
+    padding: 15px;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}

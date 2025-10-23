@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học menu đa cấp với class và id</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <!-- Header -->
+    <div id="header">
+        <h1>Học Class và id</h1>
+        <p>Học menu đa cấp</p>
+    </div>
+    <!-- Menu -->
+<div id="menu">
+    <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li>
+            <a href="https://vnpt.com.vn">Viễn thông</a>
+            <ul>
+                <li><a href="https://vinaphone.com.vn/di-dong/data">Gói cước data 4G/5G</a></li>
+                <li><a href="https://vnpt.com.vn/internet-wifi">Internet cáp quang Gpon/XGSpon</a></li>
+                <li><a href="#">Dịch vụ hỗ trợ thoại & kích hoạt 5G</a></li>
+            </ul>
+        </li>
+        <li>
+            <a href="#">Máy tính</a>
+            <ul>
+                <li><a href="#">Microsoft Surface</a></li>
+                <li><a href="#">Macbook</a></li>
+                <li><a href="#">Ultrabook</a></li>
+                <li><a href="#">Laptop gaming</a></li>
+                <li><a href="#">PC để bàn</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">Hỗ trợ</a></li>
+    </ul>
+</div>
+
+    <!-- Nội dung -->
+    <div id="main">
+    <div id="content">
+        <div class="header-box">
+            <h2 class="title">Phần nội dung trang</h2>
+        </div>
+        <div class="content-body">
+            <p>Đây là phần nội dung. Nó sử dụng <b>id="content"</b> để định dạng khung riêng.</p>
+            <p>Thanh menu phía trái ta sử dụng <b>class="menu"</b> để định dạng menu cụ thể, được chia ra thuộc về nhóm bên trái.</p>
+            <img src="assets/img/tải xuống.jpg" alt="Hình ảnh minh họa" style="max-width:auto; height:auto"><br>
+            <a href="#" class="btn">Xem Thêm</a>
+        </div>
+    </div>
+    <div id="sidebar">
+        <div class="header-box">
+            <h3 class="title">Sidebar</h3>
+        </div>
+        <div class="content-body">
+            <p>Đây là phần sidebar, dùng chung class bên trái có cùng phong cách với nội dung chính.</p>
+            <img src="assets/img/tải xuống.png" alt="Hình ảnh minh họa" style="max-width:auto; height:auto"><br>
+            <a href="https://vnpt.com.vn" class="btn">Hỗ trợ - Chăm sóc Khách hàng</a>
+        </div>
+    </div>
+</div>
+    <!-- Footer -->
+    <div id="footer">
+        <p>© 2025 - AVN1269</p>
+    </div>
+</body>
+</html>
